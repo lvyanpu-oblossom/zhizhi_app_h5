@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+html,
+body {
+  background: #181818;
+  color: #fff;
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+&::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
